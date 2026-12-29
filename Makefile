@@ -16,7 +16,7 @@ dependencies:
 	rembg \
 	onnxruntime \
 	PyNaCl \
-	opencv-python
+	opencv-python --break-system-packages
 
 assets_files:
 	mkdir assets 
